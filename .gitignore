@@ -10,3 +10,9 @@
 
 # Generated Ruby files from Ragel
 src/*.rb
+
+# Beads issue tracking
+.beads/
+
+# PDF sample files
+*.pdf
